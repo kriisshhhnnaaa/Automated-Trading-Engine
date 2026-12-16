@@ -109,3 +109,7 @@ This repository preserves a technical project concept and its recovered requirem
 ---
 
 Project by Chaital Srivastava.
+
+## Reconstructed reference code
+
+[`reference/risk_gate.py`](reference/risk_gate.py) is a newly reconstructed, standalone python example illustrating one part of the proposed architecture. It is not recovered original source or a complete application. It has not been independently tested.
